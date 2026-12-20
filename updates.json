@@ -1,0 +1,13 @@
+{
+  "addons": {
+    "watch-later-manager@local": {
+      "updates": [
+        {
+          "version": "1.4.4",
+          "update_link": "https://raw.githubusercontent.com/OrphanSlushies/watch-later-manager/main/releases/watch-later-manager-1.4.4.xpi",
+          "update_hash": "sha256:b1c041ba6df27efb205c9294fdaaf0e66a7fbb96fab53df9151ad4abbd1c5d7a"
+        }
+      ]
+    }
+  }
+}
