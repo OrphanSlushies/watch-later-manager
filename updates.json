@@ -6,6 +6,11 @@
           "version": "1.4.4",
           "update_link": "https://raw.githubusercontent.com/OrphanSlushies/watch-later-manager/main/releases/watch-later-manager-1.4.4.xpi",
           "update_hash": "sha256:b1c041ba6df27efb205c9294fdaaf0e66a7fbb96fab53df9151ad4abbd1c5d7a"
+        },
+        {
+          "version": "1.4.5",
+          "update_link": "https://raw.githubusercontent.com/OrphanSlushies/watch-later-manager/main/releases/watch-later-manager-1.4.5.xpi",
+          "update_hash": "sha256:cb7326ddafa4b4c4c101d30d23bf016a533ba8d5f1ba84e24b03a5b40045b9cc"
         }
       ]
     }

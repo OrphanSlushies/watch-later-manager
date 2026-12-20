@@ -30,7 +30,7 @@
     window.__wlmLoaded = true;
   }
 
-  const VERSION = "1.4.4"; // shown in the header; keep in sync with manifest.json
+  const VERSION = "1.4.5"; // shown in the header; keep in sync with manifest.json
   const ORIGIN = "https://www.youtube.com";
   const BATCH_SIZE = 25;
   const BATCH_DELAY_MS = 300;

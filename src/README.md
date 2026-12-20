@@ -12,7 +12,7 @@ A browser extension (Chrome and Firefox) for cleaning up YouTube Watch Later and
 The code lives at https://github.com/OrphanSlushies/watch-later-manager. Firefox reads `updates.json` there and downloads new versions on its own (daily, or right away with about:addons › gear › **Check for Updates**). When one is ready, the toolbar icon shows a green ↑ and the manager shows an **Install update** bar. Clicking it installs the update and reloads the YouTube tab. Chrome (unpacked) still updates by replacing the folder.
 
 ## Features
-- **Version badge** next to the title (currently v1.4.4) so you can tell which build is installed.
+- **Version badge** next to the title (currently v1.4.5) so you can tell which build is installed.
 - **Theme:** Light / System / Dark switch in the header. Your choice is remembered.
 - **Library:** Watch Later and **Liked videos** are pinned at the top. Removing from Liked videos un-likes the videos.
 - **Recently removed:** every video you remove, unlike, or lose by deleting a playlist is kept here for 90 days.
@@ -30,10 +30,10 @@ The code lives at https://github.com/OrphanSlushies/watch-later-manager. Firefox
 ## Not included
 Auto-generated mixes are left out because they can't be edited.
 
-## Built on Glass UI kit
-The look and the shared components (theme, glass dropdowns, progress bar with Stop, theme switch, dialogs, version badge) come from **Glass UI kit v1.0.1** in `lib/glass-ui.js`.
+## Built on App Dev Kit
+The look and the shared components (theme, glass dropdowns, progress bar with Stop, theme switch, dialogs, version badge) come from **App Dev Kit v2.1.0** (the successor to Glass UI kit) in `lib/glass-ui.js`.
 
-**To apply a kit update:** copy the new kit's `dist/glass-ui.js` over `lib/glass-ui.js`. Then bump `version` in `manifest.json` and `VERSION` near the top of `wlm.js`, reload the extension, and refresh YouTube.
+**To apply a kit update:** copy the new kit's `ui/web/dist/glass-ui.js` over `lib/glass-ui.js`. Then bump `version` in `manifest.json` and `VERSION` near the top of `wlm.js`, reload the extension, and refresh YouTube.
 
 `wlm.js` holds only this app's own logic. It's plain, readable JavaScript with no build step.
 

@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "Watch Later & Playlist Manager (local)",
-  "version": "1.4.4",
+  "version": "1.4.5",
   "description": "Filter, bulk-remove, move and tidy your YouTube Watch Later and playlists. Runs only on youtube.com and talks to no other server.",
   "action": {
     "default_title": "Watch Later & Playlist Manager (local)",
